@@ -1,7 +1,5 @@
 # User Guide
 
-If you are looking for usage, click [here](#usage)
-
 ## I. Layout overview
 
 ![layout](https://github.com/user-attachments/assets/784725be-813c-41d0-ac68-ae424275ae12)
